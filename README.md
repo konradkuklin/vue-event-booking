@@ -1,6 +1,6 @@
 # event-booking
 
-This template should help get you started developing with Vue 3 in Vite.
+Includes db.json backed mock server
 
 ## Recommended IDE Setup
 
